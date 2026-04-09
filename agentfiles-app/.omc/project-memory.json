@@ -1,0 +1,261 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775751609286,
+  "projectRoot": "/Users/hubo/Projects/AgentFileExplorer/agentfiles-app",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "solid-js",
+        "version": "1.9.3",
+        "category": "frontend"
+      },
+      {
+        "name": "vite",
+        "version": "6.0.3",
+        "category": "build"
+      },
+      {
+        "name": "vitest",
+        "version": "4.1.2",
+        "category": "testing"
+      }
+    ],
+    "packageManager": "pnpm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "pnpm build",
+    "testCommand": "pnpm test",
+    "lintCommand": null,
+    "devCommand": "pnpm dev",
+    "scripts": {
+      "start": "vite",
+      "dev": "vite",
+      "build": "vite build",
+      "prepare:release-config": "node scripts/prepare-tauri-release-config.mjs",
+      "serve": "vite preview",
+      "tauri": "tauri",
+      "test": "vitest",
+      "test:run": "vitest run"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "public",
+      "scripts",
+      "src",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 3,
+      "lastAccessed": 1775751609272,
+      "keyFiles": [
+        "index.html",
+        "tauri.svg",
+        "vite.svg"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 2,
+      "lastAccessed": 1775751609275,
+      "keyFiles": [
+        "tauri.svg",
+        "vite.svg"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 1,
+      "lastAccessed": 1775751609275,
+      "keyFiles": [
+        "prepare-tauri-release-config.mjs"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 4,
+      "lastAccessed": 1775751609275,
+      "keyFiles": [
+        "App.css",
+        "App.tsx",
+        "index.tsx",
+        "vite-env.d.ts"
+      ]
+    },
+    "src-tauri": {
+      "path": "src-tauri",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1775751609276,
+      "keyFiles": [
+        "Cargo.lock",
+        "Cargo.toml",
+        "build.rs",
+        "tauri.conf.json"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 0,
+      "lastAccessed": 1775751609276,
+      "keyFiles": []
+    },
+    "dist/assets": {
+      "path": "dist/assets",
+      "purpose": "Static assets",
+      "fileCount": 17,
+      "lastAccessed": 1775751609276,
+      "keyFiles": [
+        "core-C2AZlFvt.js",
+        "engine-javascript-C11e2wmn.js",
+        "github-dark-default-Cuk6v7N8.js"
+      ]
+    },
+    "src/assets": {
+      "path": "src/assets",
+      "purpose": "Static assets",
+      "fileCount": 1,
+      "lastAccessed": 1775751609277,
+      "keyFiles": [
+        "logo.svg"
+      ]
+    },
+    "src/components": {
+      "path": "src/components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1775751609277,
+      "keyFiles": []
+    },
+    "src/lib": {
+      "path": "src/lib",
+      "purpose": "Library code",
+      "fileCount": 16,
+      "lastAccessed": 1775751609278,
+      "keyFiles": [
+        "catalogActions.ts",
+        "logger.ts",
+        "marketplace.ts"
+      ]
+    },
+    "src/test": {
+      "path": "src/test",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1775751609278,
+      "keyFiles": [
+        "setup.ts"
+      ]
+    },
+    "src/types": {
+      "path": "src/types",
+      "purpose": "Type definitions",
+      "fileCount": 1,
+      "lastAccessed": 1775751609278,
+      "keyFiles": [
+        "js-yaml.d.ts"
+      ]
+    },
+    "src-tauri/src": {
+      "path": "src-tauri/src",
+      "purpose": "Source code",
+      "fileCount": 2,
+      "lastAccessed": 1775751609279,
+      "keyFiles": [
+        "lib.rs",
+        "main.rs"
+      ]
+    },
+    "tests/fixtures": {
+      "path": "tests/fixtures",
+      "purpose": "Test fixtures",
+      "fileCount": 0,
+      "lastAccessed": 1775751609279,
+      "keyFiles": []
+    },
+    "tests/lib": {
+      "path": "tests/lib",
+      "purpose": "Library code",
+      "fileCount": 13,
+      "lastAccessed": 1775751609279,
+      "keyFiles": [
+        "catalogActions.test.ts",
+        "marketplace.test.ts",
+        "obsidianMigration.test.ts"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src-tauri/tauri.conf.json",
+      "accessCount": 3,
+      "lastAccessed": 1775751835048,
+      "type": "file"
+    },
+    {
+      "path": "src-tauri/Cargo.toml",
+      "accessCount": 1,
+      "lastAccessed": 1775751625567,
+      "type": "file"
+    },
+    {
+      "path": "src-tauri/src/lib.rs",
+      "accessCount": 1,
+      "lastAccessed": 1775751625609,
+      "type": "file"
+    },
+    {
+      "path": "src-tauri/capabilities/default.json",
+      "accessCount": 1,
+      "lastAccessed": 1775751655224,
+      "type": "file"
+    },
+    {
+      "path": "src-tauri/src/commands/scanner.rs",
+      "accessCount": 1,
+      "lastAccessed": 1775751656517,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
