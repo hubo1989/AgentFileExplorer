@@ -1,0 +1,127 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    "log:default",
+    {
+      "identifier": "fs:scope",
+      "allow": [
+        {
+          "path": "$APPLOG/**"
+        },
+        {
+          "path": "$HOME/.claude/**"
+        },
+        {
+          "path": "$HOME/.cursor/**"
+        },
+        {
+          "path": "$HOME/.codex/**"
+        },
+        {
+          "path": "$HOME/.copilot/**"
+        },
+        {
+          "path": "$HOME/.codeium/**"
+        },
+        {
+          "path": "$HOME/.windsurf/**"
+        },
+        {
+          "path": "$HOME/.gemini/**"
+        },
+        {
+          "path": "$HOME/.pi/**"
+        },
+        {
+          "path": "$HOME/.agents/**"
+        },
+        {
+          "path": "$HOME/.skillkit/**"
+        },
+        {
+          "path": "$HOME/.nvm/**"
+        },
+        {
+          "path": "$HOME/.bun/**"
+        },
+        {
+          "path": "$HOME/.local/**"
+        },
+        {
+          "path": "$HOME/.config/**"
+        },
+        {
+          "path": "$HOME/Applications/**"
+        },
+        {
+          "path": "$HOME/Projects/**"
+        },
+        {
+          "path": "/Applications/**"
+        },
+        {
+          "path": "/usr/local/bin/**"
+        },
+        {
+          "path": "/opt/homebrew/bin/**"
+        }
+      ]
+    },
+    "fs:default",
+    {
+      "identifier": "http:default",
+      "allow": [
+        {
+          "url": "https://skills.sh/**"
+        },
+        {
+          "url": "https://api.github.com/**"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/**"
+        }
+      ]
+    },
+    "opener:default",
+    {
+      "identifier": "shell:allow-execute",
+      "allow": [
+        {
+          "name": "echo-probe",
+          "cmd": "echo",
+          "args": [
+            {
+              "validator": ".+"
+            }
+          ],
+          "sidecar": false
+        },
+        {
+          "name": "skillkit",
+          "cmd": "skillkit",
+          "args": true,
+          "sidecar": false
+        },
+        {
+          "name": "skills-npx",
+          "cmd": "npx",
+          "args": true,
+          "sidecar": false
+        },
+        {
+          "name": "skills-bunx",
+          "cmd": "bunx",
+          "args": true,
+          "sidecar": false
+        }
+      ]
+    },
+    "store:default",
+    "updater:default"
+  ]
+}

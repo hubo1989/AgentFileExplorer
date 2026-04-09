@@ -1,0 +1,7 @@
+{
+  "tool_name": "Glob",
+  "tool_input_preview": "{\"pattern\":\"agentfiles-app/src-tauri/capabilities/**/*\"}",
+  "error": "spawn /Users/hubo/.clawgod/vendor/ripgrep/arm64-darwin/rg ENOENT",
+  "timestamp": "2026-04-09T16:20:33.944Z",
+  "retry_count": 1
+}
